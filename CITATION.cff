@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo preprint using the DOI below."
+title: "Rosenblatt mixing and Bernoulli shifts at the exponential threshold"
+authors:
+  - family-names: Liu
+    given-names: Zhouding
+doi: "10.5281/zenodo.25694891"
+url: "https://doi.org/10.5281/zenodo.25694891"
+repository-code: "https://github.com/ffxrqyzby954-create/Ornstein-Rosenblatt-Exponential-Threshold"
+preferred-citation:
+  type: generic
+  title: "Rosenblatt mixing and Bernoulli shifts at the exponential threshold"
+  authors:
+    - family-names: Liu
+      given-names: Zhouding
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25694891"
+  url: "https://doi.org/10.5281/zenodo.25694891"
